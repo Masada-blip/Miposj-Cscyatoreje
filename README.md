@@ -367,6 +367,12 @@ Mēpoßj Cßcyatoreje uses **affixes** to derive new words from roots:
 | Prefix | Function | Example |
 |--------|----------|---------|
 | `Ēl-` | Privative (without X) | `ēl-palay` (without dignity) |
-| `à-` | Negation (not X) | `à-yàtēlda` (doesn't work)
-| 
+| `à-` | Negation (not X) | `à-yàtēlda` (doesn't work) |
+| `Là-` | Nominalizer (forms an abstract noun denoting a quality or state) | `là-kàyso` (redness) |
+| `Ce-` | Forms a collective, communal, or institutional noun from a root | `ce-göm` (settlement; community of houses) |
+
+
+
+
+
 
