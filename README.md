@@ -132,7 +132,7 @@ The plural suffix 'tß, when preceding a consonant, is realized phonetically as 
 
 Example:
 - Base: göm (house)  
-- Plural before consonant: göm'tß → realized as gömà [ˈɡøːmʌ]
+- Plural before consonant: göm'tß → realized (but not writing) as gömà [ˈɡøːmʌ]
 
 ## Phonology
 
@@ -202,8 +202,8 @@ Long vowels are represented by **digraphs** and are pronounced with extended dur
 
 | Combination | Phonetic Value | Notes |
 |-------------|----------------|-------|
-| **mm** | [m̃] | Geminate nasal, nasalization |
-| **nn** | [ñ] | Geminate nasal, palatal coloring |
+| **mm** | [mː] | Long, strongly voiced nasal; has a buzzy, slightly vibrating quality |
+| **nn** | [ɲ] | Geminate nasal, palatal coloring |
 
 #### Velar Nasalization
 
@@ -242,8 +242,8 @@ The letter **ß** has **two distinct realizations** depending on phonetic contex
 #### Hard *Ll*
 
 - **Ll** is realized as **[l]** (hard/velarized)
-- **Exception:** If **Ll ** is followed by **Ö**, the hard *l* undergoes **softening**:
-  - Ll + Ö → [ʎ] (soft realization)
+- **Exception:** If **Ll ** is followed by **Ö**, the hard *l* undergoes **palatalized**:
+  - Ll + Ö → [lʲ]
 
 The same rule applies to all other phonemes: any consonant before Ö is palatalized.
 
@@ -280,12 +280,15 @@ Example: `lemmbre` [lʲɛmbrə] (summer) — the final **e** reduces to [ə] in 
 
 #### Stress and Syllabification
 
-Stress in Mēpoßj is not fully predictable, and the following are tendencies rather than universal rules:
+*Stress in Mēpoßj is not fully predictable, and the following are tendencies rather than universal rules*:
 
 In inflected forms, stress often falls on the case-marked form, commonly on its final syllable. Examples: vēvEr, mēpOßj.
 In longer words, stress may shift to the penultimate syllable. This shift is not obligatory.
 Long vowels, including sequences such as öo, ēe, and üö, may attract stress.
-*[To be documented: Open/closed syllable principles, syllable boundaries]*
+
+*The letter ß before consonants*: Outside the special sequence cßc, ß is pronounced “sh” when it immediately precedes a consonant. This sequence is not allowed at the beginning of a word, but it may occur in the middle or at the end of a word. For example, initial ßb- is not allowed, while medial or final -ß followed by a consonant is allowed. The sequence ßj represents a single phoneme, “sh.”
+
+Open and closed syllables: No special rules are currently documented.
 
 ## Grammar
 
@@ -326,7 +329,7 @@ Mēpoßj Cßcyatoreje employs an extensive **nominative-accusative case system**
 15. **Pößjkkje** (Possessivus): `-poßj` — Possession
 16. **ßöolkkje** (Accusativus/Partitivus): `-öol` — Direct object
 17. **berkkje** (Adessivus): `-ber` — On (functional/surface)
-18. **ßcßēkkje** (Ablativus): `-ßcße` — Origin/material
+18. **cßcēkkje** (Ablativus): `-cßce` — Origin/material
 19. **Pömkkje** (Perlativus): `-pöm` — Along/through
 20. **Verkkjē** (Benefactivus): `-ver` — For (benefit/purpose)
 
@@ -345,28 +348,25 @@ Mēpoßj Cßcyatoreje uses **affixes** to derive new words from roots:
 |--------|----------|---------|
 | `-ot` | Agentive (one who does X) | `löoyl-ot` (author) |
 | `-ßjēe` | Diminutive (small/cute) | `göm-ßjēe` (little house) |
-| `-eo` | Comparative (more X) | `kàyso-eo` (more red) |
-| `-ero` | Superlative (most X) | `kàyso-ero` (most red) |
+| `-eo` | Comparative (more X) | `kàys-eo` (more red) |
+| `-ero` | Superlative (most X) | `kàys-ero` (most red) |
 | `-el` | Attenuative (a bit X) | `cßcnoy-el` (a bit hot) |
-
-#### Prefixes
-
-| Prefix | Function | Example |
-|--------|----------|---------|
-| `Ēl-` | Privative (without X) | `ēl-palay` (without dignity) |
-| `à-` | Negation (not X) | `à-yàtēlda` (doesn't work) |
-| `Ce-` | Collective (all/together) | `ce-göm'tß` (housing development) |
-| `Là-` | Nominalization (act of X) | `là-yàtēl` (work, the act of working) |
-
-### Word Order
-
-*[To be documented: SVO/SOV preferences, topicalization, clause structure]*
-
-### Adjective Agreement
+# Adjective Agreement
 
 *[To be documented: Agreement patterns with nouns in case, number, gender]*
 
 ### Verbal Aspect
 
 *[To be documented: Perfective/imperfective distinctions, if present]*
+
+
+
+
+#### Prefixes
+
+| Prefix | Function | Example |
+|--------|----------|---------|
+| `Ēl-` | Privative (without X) | `ēl-palay` (without dignity) |
+| `à-` | Negation (not X) | `à-yàtēlda` (doesn't work)
+| 
 
