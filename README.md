@@ -280,7 +280,12 @@ Example: `lemmbre` [lʲɛmbrə] (summer) — the final **e** reduces to [ə] in 
 
 #### Stress and Syllabification
 
-*[To be documented: Default stress patterns, open/closed syllable principles, syllable boundaries]*
+Stress in Mēpoßj is not fully predictable, and the following are tendencies rather than universal rules:
+
+In inflected forms, stress often falls on the case-marked form, commonly on its final syllable. Examples: vēvEr, mēpOßj.
+In longer words, stress may shift to the penultimate syllable. This shift is not obligatory.
+Long vowels, including sequences such as öo, ēe, and üö, may attract stress.
+*[To be documented: Open/closed syllable principles, syllable boundaries]*
 
 ## Grammar
 
