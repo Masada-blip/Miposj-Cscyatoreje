@@ -209,7 +209,7 @@ Long vowels are represented by **digraphs** and are pronounced with extended dur
 
 | Combination | Phonetic Value | Notes |
 |-------------|----------------|-------|
-| **nd** | [ŋ] | Nasal assimilates to following velar position |
+| **nd** | [ŋ] | Velar nasal, as in English *sing* |
 
 #### Glottalized Consonants (in some speakers)
 
@@ -338,6 +338,18 @@ Mēpoßj Cßcyatoreje uses **affixes** to derive new words from roots:
 | `-eo` | Comparative (more X) | `kàys-eo` (more red) |
 | `-ero` | Superlative (most X) | `kàys-ero` (most red) |
 | `-el` | Attenuative (a bit X) | `cßcnoy-el` (a bit hot) |
+
+When a vowel-initial suffix is added to a vowel-final stem, the stem-final vowel is deleted and the suffix is retained:
+
+- `kàyso + -eo → kàys-eo` (“redder”)
+- `kàyso + -ero → kàys-ero` (“reddest”)
+
+Derivational suffixes precede case endings. The suffix order is:
+
+**stem + derivational suffix(es) + case ending**
+
+A case ending is added to the fully derived form.
+
 
 #### Prefixes
 
