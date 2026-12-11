@@ -219,19 +219,6 @@ Long vowels are represented by **digraphs** and are pronounced with extended dur
 
 ---
 
-### Fricative *ß*: Conditional Realization
-
-The letter **ß** has **two distinct realizations** depending on phonetic context:
-
-| Context | Realization | Example |
-|---------|-------------|---------|
-| **Before consonants** | [ʃ] | ßòp [ʃɔp] (under) |
-| **Before vowels** | [z] | ßcße [ze] (ablative case) |
-
-**Rule:** *ß* is **never word-initial** in the orthography of Mēpoßj Cßcyatoreje.
-
----
-
 ### L-Softness and Velar Lowering
 
 #### Soft *L* (Default)
