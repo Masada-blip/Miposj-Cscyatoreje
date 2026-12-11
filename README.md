@@ -203,7 +203,7 @@ Long vowels are represented by **digraphs** and are pronounced with extended dur
 | Combination | Phonetic Value | Notes |
 |-------------|----------------|-------|
 | **mm** | [mː] | Long, strongly voiced nasal; has a buzzy, slightly vibrating quality |
-| **nn** | [ɲ] | Geminate nasal, palatal coloring |
+| **nn** | [ɲː] | Geminate nasal, palatal coloring |
 
 #### Velar Nasalization
 
