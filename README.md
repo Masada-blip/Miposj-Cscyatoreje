@@ -271,7 +271,7 @@ Example: `lemmbre` [lʲɛmbrə] (summer) — the final **e** reduces to [ə] in 
 
 In inflected forms, stress often falls on the case-marked form, commonly on its final syllable. Examples: vēvEr, mēpOßj.
 In longer words, stress may shift to the penultimate syllable. This shift is not obligatory.
-Long vowels, including sequences such as öo, ēe, and üö, may attract stress.
+Long vowels, including sequences such as öo, ēe, and üo, may attract stress.
 
 *The letter ß before consonants*: Outside the special sequence cßc, ß is pronounced “sh” when it immediately precedes a consonant. This sequence is not allowed at the beginning of a word, but it may occur in the middle or at the end of a word. For example, initial ßb- is not allowed, while medial or final -ß followed by a consonant is allowed. The sequence ßj represents a single phoneme, “sh.”
 
