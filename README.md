@@ -355,13 +355,6 @@ Mēpoßj Cßcyatoreje uses **affixes** to derive new words from roots:
 
 *[To be documented: Agreement patterns with nouns in case, number, gender]*
 
-### Verbal Aspect
-
-*[To be documented: Perfective/imperfective distinctions, if present]*
-
-
-
-
 #### Prefixes
 
 | Prefix | Function | Example |
@@ -370,6 +363,11 @@ Mēpoßj Cßcyatoreje uses **affixes** to derive new words from roots:
 | `à-` | Negation (not X) | `à-yàtēlda` (doesn't work) |
 | `Là-` | Nominalizer (forms an abstract noun denoting a quality or state) | `là-kàyso` (redness) |
 | `Ce-` | Forms a collective, communal, or institutional noun from a root | `ce-göm` (settlement; community of houses) |
+
+
+### Verbal Aspect
+
+*[To be documented: Perfective/imperfective distinctions, if preseAgreement
 
 
 
