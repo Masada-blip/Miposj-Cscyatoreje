@@ -184,7 +184,7 @@ Long vowels are represented by **digraphs** and are pronounced with extended dur
 | **Y** | [j] | Voiced palatal approximant |
 | **L** | [lʲ] | Voiced alveolar lateral (soft/palatal) — default realization |
 | **Ll** | [l] | Voiced alveolar lateral (hard/velarized) |
-| **ß** | [ʃ] | See § Fricative *ß* below |
+| **ß** | [ʃ] | s/sh |
 
 ---
 
