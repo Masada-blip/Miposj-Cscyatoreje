@@ -362,13 +362,18 @@ A case ending is added to the fully derived form.
 
 # Adjective Agreement
 
-*[To be documented: Agreement patterns with nouns in case, number, gender]*
+Mēpoßj Cßcyatoreje has no grammatical gender. Adjectives do not change form to agree with nouns in number or case. Number and case markers attach to the noun, while the adjective remains unchanged.
 
+- `kàyso göm` — red house
+- `kàyso göm'tß` — red houses
+- `Ga kàyso gömēn` — in the house
 
+Comparative, superlative, and attenuative suffixes modify the adjective itself; they are not agreement markers.
 
 ### Verbal Aspect
 
-*[To be documented: Perfective/imperfective distinctions, if preseAgreement
+Mēpoßj Cßcyatoreje has no grammatical distinction between perfective and imperfective aspect. Verbs do not change form to mark an event as completed or ongoing. Whether an event is ongoing, habitual, or completed is understood from context.
+
 
 
 
