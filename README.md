@@ -351,9 +351,6 @@ Mēpoßj Cßcyatoreje uses **affixes** to derive new words from roots:
 | `-eo` | Comparative (more X) | `kàys-eo` (more red) |
 | `-ero` | Superlative (most X) | `kàys-ero` (most red) |
 | `-el` | Attenuative (a bit X) | `cßcnoy-el` (a bit hot) |
-# Adjective Agreement
-
-*[To be documented: Agreement patterns with nouns in case, number, gender]*
 
 #### Prefixes
 
@@ -363,6 +360,11 @@ Mēpoßj Cßcyatoreje uses **affixes** to derive new words from roots:
 | `à-` | Negation (not X) | `à-yàtēlda` (doesn't work) |
 | `Là-` | Nominalizer (forms an abstract noun denoting a quality or state) | `là-kàyso` (redness) |
 | `Ce-` | Forms a collective, communal, or institutional noun from a root | `ce-göm` (settlement; community of houses) |
+
+# Adjective Agreement
+
+*[To be documented: Agreement patterns with nouns in case, number, gender]*
+
 
 
 ### Verbal Aspect
