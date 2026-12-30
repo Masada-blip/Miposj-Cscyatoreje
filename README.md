@@ -4,7 +4,7 @@
 
 > Telegram — https://t.me/ZunroizArchiver
 
-> e-mail — popipoporodisroot.org
+> e-mail — popipoporo@disroot.org
 
 > XMPP (why not?) — zunroizarchiver@yax.im 
 
