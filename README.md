@@ -1,4 +1,12 @@
 # Mēpoßj Cßcyatoreje
+
+If you’d like me to create a constructed language for you, we can discuss it. Here’s how to contact me: 
+
+Telegram — https://t.me/ZunroizArchiver
+e-mail — popipoporodisroot.org
+XMPP (why not?) — zunroizarchiver@yax.im
+
+
 **Mēpoßj Cßcyatoreje** is an a posteriori constructed language developed for an original fictional universe. 
 Created since age 11, it blends Finno-Ugric and Germanic phonology with Slavic inflectional elements, 
 resulting in an agglutinative morphology with characteristic consonant clusters at morpheme boundaries.
