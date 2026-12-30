@@ -1,12 +1,12 @@
 # Mēpoßj Cßcyatoreje
 
-* If you’d like me to create a constructed language for you, we can discuss it. Here’s how to contact me: 
+> * If you’d like me to create a constructed language for you, we can discuss it. Here’s how to contact me: 
 
 Telegram — https://t.me/ZunroizArchiver
 
 e-mail — popipoporodisroot.org
 
-XMPP (why not?) — zunroizarchiver@yax.im *
+XMPP (why not?) — zunroizarchiver@yax.im
 
 
 **Mēpoßj Cßcyatoreje** is an a posteriori constructed language developed for an original fictional universe. 
