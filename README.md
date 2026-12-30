@@ -99,7 +99,7 @@ Over the ages, the language crystallized—unchanging, preserved as if in amber,
 
 ## Dialects and Phonetic Variation
 
-Note: Speakers of the central dialect (Cßcyatoreje) may sporadically and unselfconsciously mix phonetic features from neighboring dialects, except for the most distant southern and northen varieties. Mutual intelligibility is preserved across all varieties.
+Note: Speakers of the central dialect (Cßcyatoreje) may sporadically and unselfconsciously mix phonetic features from neighboring dialects, except for the most distant southern and northern varieties. Mutual intelligibility is preserved across all varieties.
 
 Archaic Preservation: Mutàberēereje and Rēeganu'tßreje, as geographically isolated dialects, have retained numerous archaic phonetic and morphological features not found in more central, innovative varieties.
 
