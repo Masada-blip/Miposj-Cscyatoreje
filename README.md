@@ -1,11 +1,11 @@
 # Mēpoßj Cßcyatoreje
 
 > * If you’d like me to create a constructed language for you, we can discuss it. Here’s how to contact me:
-
+>
 > Telegram — https://t.me/ZunroizArchiver
-
+>
 > e-mail — popipoporo@disroot.org
-
+>
 > XMPP (why not?) — zunroizarchiver@yax.im 
 
 
